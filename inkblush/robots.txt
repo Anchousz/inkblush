@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inblush.ru/sitemap.xml
+Host: https://inblush.ru
